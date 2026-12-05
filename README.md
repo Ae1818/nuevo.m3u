@@ -36,7 +36,7 @@ http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/ESPN3.stream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"y4Dh59dZjq+Ysdu+bcFO6Q","k":"EDrlXHlIyh0VnWdDYZ0mxA"}],"type":"temporary"}
-https://aca-live1-ott.izzigo.tv/12/out/u/dash/SKY-SPORTS-16-HD/default.mpd
+https://aca-live4-ott.izzigo.tv/12/out/u/dash/SKY-SPORTS-16-HD/default.mpd
 
 #EXTINF:-1 tvg-id=\"ESPN 3 HD.uy\" group-title="DEPORTES" tvg-logo="" ,TVC 🇭🇳
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
