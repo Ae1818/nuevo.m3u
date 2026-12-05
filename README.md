@@ -30,7 +30,13 @@ http://190.93.224.42/ESPN/index.m3u8
 https://cdnbarinas.tvzamora.com/espn2/index.m3u8
 
 #EXTINF:-1 tvg-id=\"ESPN 3 HD.uy\" group-title="DEPORTES" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" ,ESPN 3
-https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
+http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/ESPN3.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/SuTOqKi.png" group-title="DEPORTES",Sky Sports 16
+#EXTVLCOPT:http-user-agent=izzigo/11.6.5(4)_prd izzigo ahh (Linux;Android 16) ExoPlayerLib/2.14.2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"y4Dh59dZjq+Ysdu+bcFO6Q","k":"EDrlXHlIyh0VnWdDYZ0mxA"}],"type":"temporary"}
+https://aca-live1-ott.izzigo.tv/12/out/u/dash/SKY-SPORTS-16-HD/default.mpd
 
 #EXTINF:-1 tvg-id=\"ESPN 3 HD.uy\" group-title="DEPORTES" tvg-logo="" ,TVC 🇭🇳
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
