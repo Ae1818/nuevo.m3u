@@ -59,6 +59,14 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SG%20Dynamo%20Dresden%20Vs%20FC%20St.%20Pauli.jpg" group-title="LIGAS EUROPEAS", LIGA ESPAÑOLA (2)
 http://cdn-zapster-ros.trapemn.tv:1935/Zapster-hls/dsports1/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://juani.webcindario.com/img/dsports1.png" group-title="DEPORTES", D Sports ar
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"WCxrp/ZLvA8tkcawwmV2DA","kid":"RbvVgvIg9Dj4lkUNgwaj8g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hubonmgf5k/out/v1/10560d92577e4917973aa4624124ecd6/cenc-sd.mpd
+###https://rakuten-euronews-4-es.samsung.wurl.tv/playlist.m3u8###
+###https://1059-vos.dtvott.com/DASH/manifest.mpd###
+
+
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SG%20Dynamo%20Dresden%20Vs%20FC%20St.%20Pauli.jpg" group-title="LIGAS EUROPEAS", LIGA ESPAÑOLA (4)
 http://190.93.224.42/ESPN/index.m3u8
 
