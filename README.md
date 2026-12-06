@@ -51,6 +51,8 @@ https://live1-ott.izzigo.tv/14/out/u/dash/FOX-ONE-PLUS-HD/default.mpd
 #KODIPROP:inputstream.adaptive.license_key=cb80e1e7d7598eaf98b1dbbe6dc14ee9:103ae55c7948ca1d159d6743619d26c4
 https://nog-live1-ott.izzigo.tv/12/out/u/dash/SKY-SPORTS-16-HD/default.mpd
 
+#EXTINF:-1 tvg-chno="361.1" tvg-id="vacio" tvg-logo="https://i.imgur.com/By7u70X.png" group-title="INFANTIL",CN City
+https://envivo.cncity.live/hls/envivo.m3u8
 
 #EXTINF:-1 tvg-id=\"ESPN 2 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="DEPORTES", ESPN 2
 https://cdnbarinas.tvzamora.com/espn2/index.m3u8
