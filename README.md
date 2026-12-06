@@ -68,6 +68,13 @@ http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/ESPN3.stream/playlist.m3u8
 https://aca-live4-ott.izzigo.tv/12/out/u/dash/DREAM-WORKS-HD/default.mpd
 
 
+#EXTINF:-1 type="stream" channelId="-1" group-title="INFANTIL" tvg-logo="https://i.imgur.com/nmZ2nId.png", BOB ESPONJA 24/7 
+http://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
+
+
+#EXTINF:-1 type="stream" channelId="-1" group-title="CINE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4a/Ent_Channel_Logo.png",ENT FAMILY
+https://cdn.global.elektamedia.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/master.m3u8
+
 #EXTINF:-1 tvg-id=\"ESPN 3 HD.uy\" group-title="DEPORTES" tvg-logo="" ,TVC 🇭🇳
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8
 
