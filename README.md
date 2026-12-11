@@ -65,6 +65,15 @@ http://cdn-zapster-ros.trapemn.tv:1935/zapster-hls/ESPN3.stream/playlist.m3u8
 #KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"olXhOE2z6c5+A0noqpufdw","k":"QEzE+0X4LJp9/9PSSWzKIA"}],"type":"temporary"}
 https://aca-live4-ott.izzigo.tv/12/out/u/dash/DREAM-WORKS-HD/default.mpd
 
+#EXTINF:-1 tvg-id="football" tvg-name="Dash | LIVE | Al Ittihad vs Al Ahli [HD] | 12-12-2026 00:30 WIB" tvg-logo="https://static.vipbox.ga/img/home/soccer.webp" group-title="LIGAS EUROPEAS",LIGA ARABE (2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-origin=https://vi-cache02.atnicdn.com
+#EXTVLCOPT:http-referrer=https://vi-cache02.atnicdn.com/
+#KODIPROP:inputstream.adaptive.manifest_type=dash
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
+
 
 #EXTINF:-1 type="stream" channelId="-1" group-title="INFANTIL" tvg-logo="https://i.imgur.com/nmZ2nId.png", BOB ESPONJA 24/7 
 http://jmp2.uk/plu-6254598f5083f800076d8563.m3u8
