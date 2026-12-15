@@ -24,6 +24,10 @@ https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nick Jr
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
+#EXTINF:-1 tvg-chno="460" tvg-id="HBOFamilyLatinAmerica.us@HD" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/notzairdev/onda-tv/main/logos/hbofamilylatinamerica-us.png" group-title="CINE",HBO Family
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 16; Pixel 10) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Safari/537.36
+https://cdnbarinas.tvzamora.com/hbofamily/tracks-v1a2/mono.m3u8
+
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="CULTURA", History Channel
 https://cdnbarinas.tvzamora.com/history/tracks-v1a1/mono.m3u8
 
