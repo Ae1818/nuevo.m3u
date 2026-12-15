@@ -24,6 +24,13 @@ https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nick Jr
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="CULTURA", History Channel
+https://cdnbarinas.tvzamora.com/history/tracks-v1a1/mono.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="CULTURA", History 2
+https://cdnbarinas.tvzamora.com/history2/tracks-v1a1/mono.m3u8 
+
 #EXTINF:-1 tvg-name="DSports Uruguay" tvg-logo="https://i.postimg.cc/1RW8b69D/worldtv2.png" group-title="DEPORTES",DSports Uruguay 🇺🇾
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
