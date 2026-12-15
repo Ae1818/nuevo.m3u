@@ -24,11 +24,11 @@ https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nick Jr
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="CULTURA", History Channel
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="CULTURA", History Channel
 https://cdnbarinas.tvzamora.com/history/tracks-v1a1/mono.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="CULTURA", History 2
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="CULTURA", History 2
 https://cdnbarinas.tvzamora.com/history2/tracks-v1a1/mono.m3u8 
 
 #EXTINF:-1 tvg-name="DSports Uruguay" tvg-logo="https://i.postimg.cc/1RW8b69D/worldtv2.png" group-title="DEPORTES",DSports Uruguay 🇺🇾
