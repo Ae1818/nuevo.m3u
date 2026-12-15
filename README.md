@@ -17,11 +17,12 @@ http://45.5.118.152:8000/play/a0dh/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://cdn-edge2.cef-technology.com/wow/wow_tv/playlist.m3u8
 
-#EXTINF:0 type="favorites" channelId="-1" group="EL SALVADOR" logo="https://i.imgur.com/itqQEux.png",Canal 11 TuTV
-https://stream.giostreaming.app/canal11/canal11.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nickelodeonn
+https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/d34hZkDX/Ednar33-TV.png" group-title="INFANTIL", Alabanza y Palabra
-https://5bf8041cb3fed.streamlock.net/alabanzaypalabrakids/alabanzaypalabrakids/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nick Jr
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
 #EXTINF:-1 tvg-name="DSports Uruguay" tvg-logo="https://i.postimg.cc/1RW8b69D/worldtv2.png" group-title="DEPORTES",DSports Uruguay 🇺🇾
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
