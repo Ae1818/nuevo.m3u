@@ -31,6 +31,14 @@ https://cdnbarinas.tvzamora.com/hbofamily/tracks-v1a2/mono.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="CULTURA", History Channel
 https://cdnbarinas.tvzamora.com/history/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="AvatarLaLeyendadeAang.us" tvg-logo="" group-title="INFANTIL",Avatar: La Leyenda de Aang
+https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8
+
+#EXTINF:-1 tvg-id="HeyArnold.us" tvg-logo="" group-title="INFANTIL",Hey Arnold!
+https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
+
+#EXTINF:-1 tvg-id="NickelodeonClasico.us" tvg-logo="" group-title="INFANTIL",Nickelodeon Clásico
+https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="CULTURA", History 2
 https://cdnbarinas.tvzamora.com/history2/tracks-v1a1/mono.m3u8 
