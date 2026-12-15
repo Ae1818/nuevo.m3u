@@ -20,6 +20,8 @@ https://cdn-edge2.cef-technology.com/wow/wow_tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nickelodeonn
 https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 
+#EXTINF:-1 tvg-id="ElChavoTV.mx" tvg-logo="" group-title="INFANTIL",El Chavo TV
+https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="INFANTIL", Nick Jr
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
