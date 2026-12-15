@@ -31,6 +31,9 @@ https://cdnbarinas.tvzamora.com/history/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/History2_logo_%282022%29.svg/500px-History2_logo_%282022%29.svg.png" group-title="CULTURA", History 2
 https://cdnbarinas.tvzamora.com/history2/tracks-v1a1/mono.m3u8 
 
+#EXTINF:-1 tvg-logo="" group-title="CULTURA", Distrito Comedia
+http://15.204.142.109:22880/TELEVISA-PROVEEDOR-DISTRITO-COMEDIA/index.m3u8
+
 #EXTINF:-1 tvg-name="DSports Uruguay" tvg-logo="https://i.postimg.cc/1RW8b69D/worldtv2.png" group-title="DEPORTES",DSports Uruguay 🇺🇾
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
