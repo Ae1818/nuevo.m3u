@@ -17,6 +17,10 @@ http://45.5.118.152:8000/play/a0dh/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 
+#EXTINF:-1 tvg-country="SV" group-title="EL SALVADOR" tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/Canal10SV.png",Canal 10
+https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOhkQ31fCGQsK2s6X4OvOY44dcMF_wiuKRK-OxLuLxZED_3QoVhXN1mzc&s=10" group-title="EL SALVADOR",TL+ HD Santa Ana 
 https://cdn.global.elektamedia.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
 
