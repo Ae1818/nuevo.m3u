@@ -750,6 +750,8 @@ https://archive.org/download/scooby-doo-aloha-el-misterio-de-la-isla-1080p-id-24
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/w780/2t9FAfbvdl3MmgMwj57Y2B6Csvy.jpg" group-title="PELICULAS",Jimmy neutron el niño genio (2001)
 https://dl.dropbox.com/s/vulglxgzrys4fur/Jimmy%20neutron%20el%20ni%C3%B1o%20genio%20%282001%29.mp4
 
+#EXTINF:-1 tvg-logo="" group-title="PELICULAS", DRAKE & JOSH (feliz navidad 2008)
+http://archive.org/download/edisam1/Sub1d0_p4r4_5tr34ming_A85_CM/24.avi
 
 #EXTINF:-1 tvg-id="actualidad.rt.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/RT_Espa%C3%B1ol.png" group-title="NOTICIAS",RT en Español
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
