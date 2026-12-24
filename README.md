@@ -183,6 +183,9 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hubonmgf
 ###https://rakuten-euronews-4-es.samsung.wurl.tv/playlist.m3u8###
 ###https://1059-vos.dtvott.com/DASH/manifest.mpd###
 
+#EXTINF:0001 tvg-id="QZEAJeeTLKu6D6" tvg-chno="119" group-title="INFANTIL" tvg-logo="", Pocoyo
+https://d16ecq77cfclte.cloudfront.net/Pocoyo_GB.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/SG%20Dynamo%20Dresden%20Vs%20FC%20St.%20Pauli.jpg" group-title="LIGAS EUROPEAS", LIGA ESPAÑOLA (4)
 http://190.93.224.42/ESPN/index.m3u8
