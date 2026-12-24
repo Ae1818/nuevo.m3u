@@ -17,7 +17,10 @@ http://45.5.118.152:8000/play/a0dh/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 
-#EXTINF:-1 tvg-country="SV" group-title="EL SALVADOR" tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/Canal10SV.png",Canal 10
+#EXTINF:-1 tvg-logo="" group-title="DEPORTES", FUTV 🇨🇷
+http://181.119.177.253:8000/play/a06n/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/Canal10SV.png" group-title="EL SALVADOR", CANAL 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
 
 
