@@ -776,10 +776,12 @@ https://dl.dropbox.com/s/vulglxgzrys4fur/Jimmy%20neutron%20el%20ni%C3%B1o%20geni
 http://archive.org/download/edisam1/Sub1d0_p4r4_5tr34ming_A85_CM/24.avi
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BZWU2NTc5OTUtYzU2NS00Yzk0LWI1MWItMTMxOGZhOTJiMjM0XkEyXkFqcGc@._V1_.jpg" group-title="PELICULAS", Mi pobre Angelito (1990)
-http://archive.org/download/alogupax1/Sub1d0_p4r4_5tr34ming_A85_v4r145_12/1.mkv
+http://go.iptvhn.net:25461/movie/5366/53662022/2310.mp4
+
 
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjc4MDI2OWUtMWJjMS00MWVmLWEyZTQtMWJlNWZlYjViZTA3XkEyXkFqcGc@._V1_.jpg" group-title="PELICULAS", Mi pobre Angelito 2 (1992)
-http://archive.org/download/alogupax1/Sub1d0_p4r4_5tr34ming_A85_v4r145_12/2.mkv
+http://go.iptvhn.net:25461/movie/5366/53662022/2311.mp4
+
 
 #EXTINF:-1 tvg-id="actualidad.rt.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/RT_Espa%C3%B1ol.png" group-title="NOTICIAS",RT en Español
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
