@@ -25,8 +25,12 @@ http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/NYLnABb.png" group-title="ESPAÑA",Cuatro 
 http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2Z2EmZF.png" group-title="ESPAÑA",DAZN 1 Spain
 http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="ESPAÑA", LA 1
+https://lge-lgla2.otteravision.com/lge/lgla1/lgla1.m3u8
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/Canal10SV.png" group-title="EL SALVADOR", CANAL 10
 https://5ca3e84a76d30.streamlock.net/tves/videotves/playlist.m3u8
