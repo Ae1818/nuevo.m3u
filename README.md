@@ -782,6 +782,9 @@ http://go.iptvhn.net:25461/movie/5366/53662022/2310.mp4
 #EXTINF:-1 tvg-logo="https://m.media-amazon.com/images/M/MV5BYjc4MDI2OWUtMWJjMS00MWVmLWEyZTQtMWJlNWZlYjViZTA3XkEyXkFqcGc@._V1_.jpg" group-title="PELICULAS", Mi pobre Angelito 2 (1992)
 http://go.iptvhn.net:25461/movie/5366/53662022/2311.mp4
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/2W6YRhS/Cuidado-beb-suelto.jpg" group-title="PELICULAS", CUIDADO BEBE SUELTO
+http://go.iptvhn.net:25461/movie/5366/53662022/2495.mp4
+
 
 #EXTINF:-1 tvg-id="actualidad.rt.com" tvg-logo="https://raw.githubusercontent.com/00504/play/refs/heads/tv/logos/RT_Espa%C3%B1ol.png" group-title="NOTICIAS",RT en Español
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
