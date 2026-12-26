@@ -109,7 +109,8 @@ https://live1-ott.izzigo.tv/6/out/u/dash/TNT-HD-H265/default.mpd
 https://envivo.cncity.live/hls/envivo.m3u8
 
 #EXTINF:-1 tvg-id=\"ESPN 2 HD.uy\" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" group-title="DEPORTES", ESPN 2
-https://cdnbarinas.tvzamora.com/espn2/index.m3u8
+https://s2.bufaloweb.com/bufalo4/index.m3u8
+
 
 #EXTINF:-1 tvg-id=\"ESPN 3 HD.uy\" group-title="DEPORTES" tvg-logo="https://espnpressroom.com/us/files/2021/06/0-ESPN-Logo-for-PressRoom.jpg" ,ESPN 3
 http://190.93.224.42/ESPN-3/index.m3u8
